@@ -1,0 +1,98 @@
+.list-table-format{
+    display: grid;
+    grid-template-columns: 0.5fr 2fr 1fr 1fr 0.5fr ;
+    align-items: center;
+    gap:10px ;
+    padding: 12px 15px;
+    border: 1px solid #cacaca;
+    font-size: 13px;
+}
+.list-table-format.title{
+    background-color: #f9f9f9;
+}
+.list-table-format img{
+    width: 50px;
+}
+.list-table {
+  width: 100%;
+  margin-top: 20px;
+}
+
+.list-table-format {
+  display: grid;
+  grid-template-columns: 100px 1fr 1fr 1fr 100px;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+  padding: 10px;
+  background: #f7f7f7;
+  border-radius: 8px;
+}
+
+.list-table-format.title {
+  font-weight: bold;
+  background: #ddd;
+}
+
+.list-table-format img {
+  width: 80px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.action-buttons button {
+  margin-right: 5px;
+  cursor: pointer;
+  padding: 4px 8px;
+  border: none;
+  background-color: #eee;
+  border-radius: 4px;
+}
+
+.action-buttons button:hover {
+  background-color: #ccc;
+}
+
+.edit-modal {
+  margin-top: 30px;
+  background: #fff3cd;
+  padding: 20px;
+  border: 1px solid #ffeeba;
+  border-radius: 8px;
+  width: 300px;
+}
+
+.edit-modal input {
+  display: block;
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 6px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.edit-buttons button {
+  margin-right: 10px;
+  padding: 6px 10px;
+  border: none;
+  background-color: #28a745;
+  color: white;
+  border-radius: 4px;
+}
+
+.edit-buttons button:last-child {
+  background-color: #dc3545;
+}
+
+@media (max-width:600px) {
+    .list-table-format{
+        grid-template-columns: 1fr 3fr 1fr;
+        gap: 15px;
+    }
+    .list-table-format.title{
+        display: none;
+
+    }
+    
+}
